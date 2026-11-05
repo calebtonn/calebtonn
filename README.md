@@ -25,6 +25,12 @@ Building AI tools, agents, and workflows — skills, automation, and enterprise 
 
 ---
 
+### Apps
+
+- **[BibleTime](https://github.com/calebtonn/BibleTime)** — macOS screen saver that tells time through scripture: the chapter is the hour, the verse is the minute. Swift, offline, three public-domain translations.
+
+---
+
 ### Tools & Utilities
 
 - **[terraform-provider-dfd](https://github.com/calebtonn/terraform-provider-dfd)** — Terraform provider for creating Data Flow Diagrams.
