@@ -16,6 +16,7 @@ Building AI tools, agents, and workflows — skills, automation, and enterprise 
 - MCP server and tools for Security Policy
 - AI for personal finance and trading
 - Agent workflows and prompt libraries for everyday work
+- A user-owned layer that keeps a record of your work across AI tools: what you meant, what you made, where you left off. Open source, coming soon
 
 ---
 
