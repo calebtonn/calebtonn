@@ -28,7 +28,7 @@ Building AI tools, agents, and workflows — skills, automation, and enterprise 
 
 ### Apps
 
-- **[BibleTime](https://github.com/calebtonn/BibleTime)** — macOS screen saver that tells time through scripture: the chapter is the hour, the verse is the minute. Swift, offline, three public-domain translations.
+- **[BibleTime](https://github.com/calebtonn/BibleTime)** — Screen saver for macOS and Windows that tells time through scripture: the chapter is the hour, the verse is the minute. Offline, three public-domain translations.
 
 ---
 
