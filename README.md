@@ -16,7 +16,7 @@ Building AI tools, agents, and workflows — skills, automation, and enterprise 
 - MCP server and tools for Security Policy
 - AI for personal finance and trading
 - Agent workflows and prompt libraries for everyday work
-- A user-owned layer that keeps a record of your work across AI tools: what you meant, what you made, where you left off. Open source, coming soon
+- **[COAL](https://github.com/calebtonn/coal)** — Cognitive Orchestration AI Layer. A record of your work that you own and any AI tool can read: what you meant, what you made, where you left off. Open source (Apache 2.0), pre-alpha. [coalmine.io](https://coalmine.io)
 
 ---
 
